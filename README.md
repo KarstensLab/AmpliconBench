@@ -1,0 +1,1 @@
+AmpliconBench is a repository containing computationally generated amplicons for 16S rRNA gene sequencing. The amplicons are derived from reference microbial genomes or genomic isolates. The intended use of the amplicons are for benchmarking micorbiome data processing tools, particulalry those for taxonomy assignment.
